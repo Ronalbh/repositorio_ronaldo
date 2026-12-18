@@ -212,3 +212,81 @@ export const JSONIcon = (props: SVGProps<SVGSVGElement>) => (
     </g>
   </svg>
 );
+
+export const JavaIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 256 346" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <path
+      fill="#0074BD"
+      d="M83.1 267.4s-13.2 7.7 9.4 10.3c27.4 3.1 41.4 2.7 71.5-3 0 0 7.9 5 19 9.3-67.7 29-153.2-1.7-99.9-16.6Zm-8.3-37.9s-14.8 11 7.8 13.3c29.2 3 52.3 3.3 92.2-4.4 0 0 5.5 5.6 14.2 8.7-81.8 23.9-172.9 1.9-114.2-17.6Z"
+    />
+    <path
+      fill="#EA2D2E"
+      d="M143.7 166.7c16.6 19.1-4.4 36.3-4.4 36.3s42.2-21.8 22.8-49.1c-18.1-25.4-32-38 43.2-81.5 0 0-118 29.5-61.6 94.3Z"
+    />
+    <path
+      fill="#0074BD"
+      d="M233.2 295.4s9.8 8-10.7 14.3c-39 11.8-162.3 15.4-196.6.5-12.3-5.4 10.8-12.8 18.1-14.4 7.6-1.6 11.9-1.3 11.9-1.3-13.7-9.7-88.7 19-38.1 27.2 138 22.4 251.5-10.1 215.4-26.3ZM89.5 190.5s-62.8 14.9-22.2 20.3c17.1 2.3 51.2 1.8 83-.9 26-2.2 52.1-6.9 52.1-6.9s-9.2 3.9-15.8 8.4c-63.8 16.8-187.1 9-151.6-8.2 30-14.5 54.5-12.7 54.5-12.7Zm112.9 62.6c64.8-33.7 34.9-66.1 13.9-61.7-5.1 1.1-7.4 2-7.4 2s1.9-3 5.5-4.3c41.4-14.5 73.2 42.9-13.3 65.6 0 0 1-.9 1.3-1.6Z"
+    />
+    <path
+      fill="#EA2D2E"
+      d="M161.3 0s35.9 35.9-34 91.1c-56.1 44.3-12.8 69.5 0 98.4-32.8-29.6-56.9-55.7-40.8-79.9C110.2 74 176 56.8 161.3 0Z"
+    />
+    <path
+      fill="#0074BD"
+      d="M95.9 344.2c62.2 4 157.8-2.2 160-31.7 0 0-4.3 11.2-51.4 20-53.1 10-118.6 8.8-157.4 2.4 0 0 8 6.6 48.8 9.3Z"
+    />
+  </svg>
+);
+
+export const SpringBootIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 256 230" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <path
+      fill="#6DB33F"
+      d="M249.6 105.7 195.8 12.6A20.3 20.3 0 0 0 178.2 2.4H70.7a20.3 20.3 0 0 0-17.6 10.2L-.7 105.7a20.3 20.3 0 0 0 0 20.3l53.8 93.1a20.3 20.3 0 0 0 17.6 10.2h107.5a20.3 20.3 0 0 0 17.6-10.2l53.8-93.1a20.3 20.3 0 0 0 0-20.3Z"
+      transform="translate(3.5 -2.4)"
+    />
+    <path
+      fill="#FFF"
+      d="M128 48.5a67.3 67.3 0 1 0 67.3 67.3A67.3 67.3 0 0 0 128 48.5Zm0 107.2a39.9 39.9 0 1 1 0-79.8 39.9 39.9 0 0 1 0 79.8Z"
+    />
+    <rect fill="#FFF" x="119" y="34" width="18" height="44" rx="4" />
+  </svg>
+);
+
+export const MySQLIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 256 256" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <circle cx="128" cy="128" r="120" fill="#00758F" />
+    <text
+      x="128"
+      y="148"
+      textAnchor="middle"
+      fill="#FFFFFF"
+      fontFamily="Arial, sans-serif"
+      fontWeight="bold"
+      fontSize="74"
+    >
+      SQL
+    </text>
+  </svg>
+);
+
+export const JavaScriptIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 256 256" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <rect width="256" height="256" rx="20" fill="#F7DF1E" />
+    <path
+      fill="#000"
+      d="M67.3 213.9l19.6-11.9c3.8 6.7 7.2 12.4 15.5 12.4 7.9 0 12.9-3.1 12.9-15.1v-81.8h24.1v82.2c0 24.9-14.6 36.3-36 36.3-19.3 0-30.5-10-36.1-22.1Zm85.2-2.6 19.6-11.3c5.2 8.4 11.9 14.6 23.7 14.6 10 0 16.3-5 16.3-11.9 0-8.2-6.5-11.2-17.5-16l-6-2.6c-17.4-7.4-28.9-16.7-28.9-36.3 0-18.1 13.8-31.9 35.3-31.9 15.3 0 26.3 5.3 34.3 19.3l-18.8 12c-4.1-7.4-8.6-10.3-15.5-10.3-7.1 0-11.5 4.5-11.5 10.3 0 7.2 4.5 10.1 14.8 14.6l6 2.6c20.5 8.8 32 17.7 32 37.9 0 21.7-17 33.6-39.9 33.6-22.4 0-36.8-10.7-43.9-24.6Z"
+    />
+  </svg>
+);
+
+export const ReactIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 256 228" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <circle cx="128" cy="114" r="22" fill="#61DAFB" />
+    <g fill="none" stroke="#61DAFB" strokeWidth="11">
+      <ellipse cx="128" cy="114" rx="115" ry="44" />
+      <ellipse cx="128" cy="114" rx="115" ry="44" transform="rotate(60 128 114)" />
+      <ellipse cx="128" cy="114" rx="115" ry="44" transform="rotate(120 128 114)" />
+    </g>
+  </svg>
+);

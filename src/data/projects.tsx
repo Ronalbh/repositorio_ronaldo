@@ -1,81 +1,82 @@
 import type { Project } from "@/types";
 import { CodeIcon, ExternalLinkIcon } from "@radix-ui/react-icons";
-import { AstroIcon, JSONIcon, TailwindCSSIcon, TypeScriptIcon, VisualStudioCodeIcon } from "@/components/atoms/icons";
+import {
+  JSONIcon,
+  JavaIcon,
+  JavaScriptIcon,
+  MySQLIcon,
+  ReactIcon,
+  SpringBootIcon,
+} from "@/components/atoms/icons";
 
 export const projects: Project[] = [
   {
-    id: "la-casa-informatica",
-    name: "La casa Informática",
+    id: "devioz-recluta",
+    name: "DeviozRecluta Express",
     description:
-      'Creé la página web para la academia de programación "La Casa Informática". Este proyecto buscaba informar y atraer a nuevos estudiantes.',
-    bannerUrl: "/poster/web.svg",
-    stackTech: [<AstroIcon />, <TailwindCSSIcon />, <TypeScriptIcon />],
+      "API REST en Java 21 y Spring Boot con arquitectura en capas (Controller, Service, Repository, Entity, DTO) para gestionar vacantes, postulantes y entrevistas, con persistencia en MySQL, Hibernate Validator y documentación en Swagger.",
+    bannerUrl: "/poster/admin.svg",
+    stackTech: [<JavaIcon />, <SpringBootIcon />, <MySQLIcon />, <JSONIcon />],
     ctas: [
       {
-        link: "https://github.com/withoutnicks/landing-la-casa-informatica",
+        link: "https://github.com/Ronalbh/devioz-recluta",
+        text: "Repository",
+        variant: "default",
+        icon: <CodeIcon />,
+      },
+    ],
+  } satisfies Project,
+  {
+    id: "tsp-juego",
+    name: "Tours Lima (TSP Interactivo)",
+    description:
+      "Aplicación que resuelve el problema del agente viajero (TSP) mediante fuerza bruta con recursión (ciclos hamiltonianos) para hallar la ruta de menor costo entre 5 destinos del Perú, con grafo interactivo en SVG.",
+    bannerUrl: "/poster/speed.svg",
+    stackTech: [<JavaScriptIcon />, <JavaIcon />],
+    ctas: [
+      {
+        link: "https://github.com/Ronalbh/tsp-juego",
         text: "Repository",
         variant: "secondary",
         icon: <CodeIcon />,
       },
       {
-        link: "https://lacasainformatica.com/",
-        text: "Visit",
-        variant: "default",
-        icon: <ExternalLinkIcon />,
-      },
-    ],
-  } satisfies Project,
-  {
-    id: "go-delivery",
-    name: "Go Delivery",
-    description:
-      "Desarrollé desde cero la aplicación móvil 'Go Delivery', una plataforma de entrega de comida a domicilio. Desarrollé interfaces de usuario intuitivas y responsivas, mejorando significativamente la experiencia del usuario final.",
-    bannerUrl: "/poster/speed.svg",
-    stackTech: [<TypeScriptIcon />, <TailwindCSSIcon />],
-    ctas: [
-      {
-        link: "https://play.google.com/store/apps/details?id=com.Go",
-        text: "Play Store",
-        variant: "secondary",
-        icon: <ExternalLinkIcon />,
-      },
-      {
-        link: "https://apps.apple.com/pe/app/go-delivery-comida-r%C3%A1pida/id6741622545",
-        text: "App Store",
-        variant: "default",
-        icon: <ExternalLinkIcon />,
-      },
-    ],
-  } satisfies Project,
-  {
-    id: "mi-cole",
-    name: "Mi Cole",
-    description:
-      "Desarrollé 'Mi Cole', una app móvil con React Native para la gestión de asistencia escolar mediante RFID. Diseñé interfaces intuitivas y aseguré una integración eficiente con el backend.",
-    bannerUrl: "/poster/admin.svg",
-    stackTech: [<TypeScriptIcon />, <TailwindCSSIcon />],
-    ctas: [
-      {
-        link: "https://play.google.com/store/search?q=MICOLE&c=apps&hl=es_PE",
-        text: "Play Store",
-        variant: "default",
-        icon: <ExternalLinkIcon />,
-      },
-    ],
-  } satisfies Project,
-  {
-    id: "qbd-farmacia",
-    name: "QBD Farmacia Magistral",
-    description:
-      "Lideré el desarrollo front-end del sistema ERP empresarial con React y TypeScript. Diseñé componentes reutilizables, interfaces intuitivas y aseguré la integración con servicios RESTful en Python.",
-    bannerUrl: "/poster/admin.svg",
-    stackTech: [<TypeScriptIcon />, <TailwindCSSIcon />],
-    ctas: [
-      {
-        link: "https://qbd-proyecto-laboratorio.onrender.com/login?returnUrl=%2Fgestion-pedidos",
+        link: "https://ronalbh.github.io/tsp-juego/",
         text: "Visitar",
         variant: "default",
         icon: <ExternalLinkIcon />,
+      },
+    ],
+  } satisfies Project,
+  {
+    id: "java-core-ejercicios",
+    name: "Java Core Developer — Ejercicios",
+    description:
+      "Colección de 47 ejercicios de fundamentos de Java y aplicaciones integradoras (cajero automático, login y mini agenda) del curso Java Core Developer en Tecylab, aplicando POO y colecciones.",
+    bannerUrl: "/poster/web.svg",
+    stackTech: [<JavaIcon />],
+    ctas: [
+      {
+        link: "https://github.com/Ronalbh/java-core-developer-ejercicios",
+        text: "Repository",
+        variant: "default",
+        icon: <CodeIcon />,
+      },
+    ],
+  } satisfies Project,
+  {
+    id: "frontend-alltoke",
+    name: "AlToke Frontend",
+    description:
+      "Aplicación web frontend desarrollada con React 18, React Router y Vite, estructurada en componentes modulares para ofrecer una navegación fluida y responsiva.",
+    bannerUrl: "/poster/web.svg",
+    stackTech: [<ReactIcon />, <JavaScriptIcon />],
+    ctas: [
+      {
+        link: "https://github.com/Ronalbh/Frontend_alltoke",
+        text: "Repository",
+        variant: "default",
+        icon: <CodeIcon />,
       },
     ],
   } satisfies Project,
